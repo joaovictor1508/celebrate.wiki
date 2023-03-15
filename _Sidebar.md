@@ -1,6 +1,7 @@
 # Celebrate 🎉
 ### [🏠 | Home][home]
 ### [📝 | Descrição][descricao]
+### [⚙️ | Processos][processos]
 ### [👥 | Equipe][equipe]
 
 [home]: https://github.com/joaovictor1508/celebrate/wiki
