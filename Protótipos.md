@@ -7,7 +7,9 @@
 
 ***
 # Contratação
+![image](https://user-images.githubusercontent.com/127452811/228995884-83fadbd8-21bd-4b2b-a16d-a06685e20f1f.png)
 
 
 ***
 # Pagamento
+![image](https://user-images.githubusercontent.com/127452811/228995982-f4b36a67-71ae-4015-8e5a-68dc7b3a484a.png)
