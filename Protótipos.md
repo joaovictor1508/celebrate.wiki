@@ -7,6 +7,7 @@
 
 ***
 # Contratação
+![image](https://user-images.githubusercontent.com/127452811/228997721-57c453d0-88db-4560-b2bd-36e26ac392d2.png)
 ![image](https://user-images.githubusercontent.com/127452811/228995884-83fadbd8-21bd-4b2b-a16d-a06685e20f1f.png)
 
 
