@@ -5,14 +5,9 @@
 ![image](https://user-images.githubusercontent.com/100852008/228987854-82aa0f2b-6c2a-4727-ba60-8bc090b0e40d.png)
 ![image](https://user-images.githubusercontent.com/100852008/228991680-d23a2b12-ccb5-4de2-bac2-723b61b5230a.png)
 
-
 ***
 # Contratação
 
 
 ***
 # Pagamento
-
-
-***
-# Reembolso
