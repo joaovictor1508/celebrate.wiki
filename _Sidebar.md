@@ -2,7 +2,7 @@
 ### [🏠	| Home][home]
 ### [📝	| Descrição][descricao]
 ### [⚙️	| Processos][processos]
-### [📱	| Protótipos][prototipos]
+### [🤖	| Protótipos][prototipos]
 ### [👥	| Equipe][equipe]
 
 [home]: https://github.com/joaovictor1508/celebrate/wiki
