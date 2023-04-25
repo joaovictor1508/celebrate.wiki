@@ -18,7 +18,6 @@
 
 ***
 # Calendário Fornecedor
-![image](https://user-images.githubusercontent.com/91041293/228999481-33cc9a1c-11cb-4443-b5e2-4ebf992fd26b.png)
-![image](https://user-images.githubusercontent.com/91041293/228999250-c2a5e4ad-99a0-4ea2-bc04-c803648b9b15.png)
+![image](https://user-images.githubusercontent.com/91041293/234428424-bbf321ad-716e-4f09-8fd6-08932987f47b.png)
 
  
