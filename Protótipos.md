@@ -1,5 +1,5 @@
 # Login/cadastro
-![Home](https://user-images.githubusercontent.com/127452811/234460770-a68da29c-17a9-483c-996f-475a8ab315d4.jpg)
+![Home](https://user-images.githubusercontent.com/127452811/234461259-e5dd76e2-1083-497c-90a8-c092169dcd22.jpg)
 ![Login Usuário](https://user-images.githubusercontent.com/127452811/234460775-74d457c7-0f0c-4c82-91cf-997d41be44e2.jpg)
 ![Login Fornecedor](https://user-images.githubusercontent.com/127452811/234461146-785d6558-f106-46a1-a527-95ba3a36d396.jpg)
 
