@@ -3,7 +3,9 @@
 ### [📝	| Descrição][descricao]
 ### [⚙️	| Processos][processos]
 ### [🤖	| Protótipos][prototipos]
+### [ D | Casos de Usos]
 ### [👥	| Equipe][equipe]
+
 
 [home]: https://github.com/joaovictor1508/celebrate/wiki
 [descricao]: https://github.com/joaovictor1508/celebrate/wiki/Descri%C3%A7%C3%A3o
