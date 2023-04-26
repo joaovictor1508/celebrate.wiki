@@ -5,6 +5,7 @@
 ![Login Fornecedor](https://user-images.githubusercontent.com/127452811/234461146-785d6558-f106-46a1-a527-95ba3a36d396.jpg)
 ![Registrar Usuário (1)](https://user-images.githubusercontent.com/127452811/234462225-2ec76197-dc82-40c0-9e88-894dd28573b0.jpg)
 ![Registrar Fornecedor](https://user-images.githubusercontent.com/127452811/234461925-78f37115-c884-474d-813a-9c3b548f3edc.jpg)
+
 ![Perfil Usuário 0](https://user-images.githubusercontent.com/127452811/234466562-917d5bee-48eb-4cb6-8829-c48f18dd48a7.jpg)
 ![Perfil Usuário 20](https://user-images.githubusercontent.com/127452811/234466605-e6302d53-f321-457b-b8ac-d02bce60dc8e.jpg)
 ![Perfil Usuário 40](https://user-images.githubusercontent.com/127452811/234466955-9f343401-f286-45c9-923c-68aff1086f0e.jpg)
