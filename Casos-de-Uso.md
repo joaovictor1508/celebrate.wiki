@@ -1,5 +1,5 @@
 # **Diagrama CSU**
-![Diagrama CSU](https://user-images.githubusercontent.com/127452811/234724120-e437bc5f-69b2-465f-857b-dd0ff6213086.png)
+![Diagrama CSU](https://user-images.githubusercontent.com/127452811/234726145-f3d77806-44a5-4c17-b9f0-5fe0a5b2fbf8.png)
 
 # **Dicionário CSU**
 ### **Atores do sistema:**
