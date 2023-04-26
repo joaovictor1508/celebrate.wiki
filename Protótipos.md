@@ -1,5 +1,5 @@
 # Login/cadastro
-![Home](https://user-images.githubusercontent.com/127452811/234456957-76d30559-2c50-4954-badb-036fa9c76e3c.jpg)
+![Home](https://user-images.githubusercontent.com/127452811/234457213-12c5d5a6-d98c-41e0-ab2c-ba0ebe73cf46.jpg)
 ![image](https://user-images.githubusercontent.com/100852008/228987835-dc97d51e-b638-42ad-974c-1faf21ed9376.png)
 ![image](https://user-images.githubusercontent.com/100852008/228991615-53f63647-cf2f-42e9-a4a0-4d456062cddb.png)
 ![image](https://user-images.githubusercontent.com/100852008/228987854-82aa0f2b-6c2a-4727-ba60-8bc090b0e40d.png)
