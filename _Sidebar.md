@@ -4,6 +4,7 @@
 ### [⚙️| Processos][processos]
 ### [🤖| Protótipos][prototipos]
 ### [📈| Casos de Uso][casos]
+### [🔖| Especificações][especificacao]
 ### [👥| Equipe][equipe]
 
 
@@ -13,6 +14,7 @@
 [prototipos]: https://github.com/joaovictor1508/celebrate/wiki/Prot%C3%B3tipos
 [casos]: https://github.com/joaovictor1508/celebrate/wiki/Casos-de-Uso
 [equipe]: https://github.com/joaovictor1508/celebrate/wiki/Equipe
+[especificacao]: https://github.com/joaovictor1508/celebrate/wiki/Especifica%C3%A7%C3%B5es
 
 
 
