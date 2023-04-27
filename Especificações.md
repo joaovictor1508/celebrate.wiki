@@ -25,8 +25,8 @@
 | Solicitante   |Celebre |
 | ------------- | ------------- |
 |1 - Solicita o cancelamento do Evento||
-|2 - Verifica pagamento    |2 - | 
-|3 - Confirma pagamento|| 
+||2 - Informa aos fornecedores o cancelamento do evento| 
+||3 - Ressarce o valor de acordo com a política de cancelamento| 
 
 ### UC004 - Cadastrar Serviço ou Produto.
 | Fornecedor | Celebre |
