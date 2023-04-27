@@ -15,8 +15,20 @@
 
 ***
 # Contratação
-![image](https://user-images.githubusercontent.com/127452811/228997721-57c453d0-88db-4560-b2bd-36e26ac392d2.png)
-![image](https://user-images.githubusercontent.com/127452811/228995884-83fadbd8-21bd-4b2b-a16d-a06685e20f1f.png)]
+![Tela Inicial](https://user-images.githubusercontent.com/127452811/235013428-3ba0ae43-0b02-4458-9ba6-c8298763dfcd.jpg)
+
+![Escolhe suas Preferências](https://user-images.githubusercontent.com/127452811/228997721-57c453d0-88db-4560-b2bd-36e26ac392d2.png)
+![Eventos](https://user-images.githubusercontent.com/127452811/235013536-853807e3-32f4-4458-a718-a47ddcf61486.jpg)
+![Visualizar Evento](https://user-images.githubusercontent.com/127452811/235013546-88523301-5f4f-4070-950a-310c834e7356.jpg)
+![Processamento Evento 1](https://user-images.git
+![Uploading Processamento Evento 2.jpg…]()
+hubusercontent.com/127452811/235013476-b951e53a-2b4a-4be9-90a6-9349f8456742.jpg)
+![Processamento Evento 3
+![Processamento Evento 4](https://user-images.githubusercontent.com/127452811/235013487-c980c24a-978a-4c7f-ae6a-559cbcd70a41.jpg)
+](https://user-images.githubusercontent.com/127452811/235013484-e81a698b-8c4f-46e5-a5f4-0fe2e1784cbc.jpg)
+![Informações do Evento Solicitado](https://user-images.githubusercontent.com/127452811/235013574-3fe2b544-d4c5-4074-93df-4f2354f59b29.jpg)
+
+
 
 ***
 # Pagamento
