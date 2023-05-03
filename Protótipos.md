@@ -16,18 +16,14 @@
 ***
 # Contratação
 ![Tela Inicial](https://user-images.githubusercontent.com/127452811/235013428-3ba0ae43-0b02-4458-9ba6-c8298763dfcd.jpg)
-
-![Escolhe suas Preferências](https://user-images.githubusercontent.com/127452811/228997721-57c453d0-88db-4560-b2bd-36e26ac392d2.png)
-![Eventos](https://user-images.githubusercontent.com/127452811/235013536-853807e3-32f4-4458-a718-a47ddcf61486.jpg)
-![Visualizar Evento](https://user-images.githubusercontent.com/127452811/235013546-88523301-5f4f-4070-950a-310c834e7356.jpg)
-![Processamento Evento 1](https://user-images.git
-![Uploading Processamento Evento 2.jpg…]()
-hubusercontent.com/127452811/235013476-b951e53a-2b4a-4be9-90a6-9349f8456742.jpg)
-![Processamento Evento 3
-![Processamento Evento 4](https://user-images.githubusercontent.com/127452811/235013487-c980c24a-978a-4c7f-ae6a-559cbcd70a41.jpg)
-](https://user-images.githubusercontent.com/127452811/235013484-e81a698b-8c4f-46e5-a5f4-0fe2e1784cbc.jpg)
-![Informações do Evento Solicitado](https://user-images.githubusercontent.com/127452811/235013574-3fe2b544-d4c5-4074-93df-4f2354f59b29.jpg)
-
+![Escolhe suas Preferências](https://user-images.githubusercontent.com/127452811/228997721-57c453d0-88db-4560-b2bd-36e26ac392d2.png)]
+![Eventos](https://user-images.githubusercontent.com/127452811/235823594-d10f05e0-f6a4-4b24-bab3-e85cb3b3c889.jpg)
+![Visualizar Evento](https://user-images.githubusercontent.com/127452811/235823685-a142a69c-040d-47c8-aee0-cd2de25cc109.jpg)
+![Processamento Evento 1](https://user-images.githubusercontent.com/127452811/235823623-378f939a-cec1-4554-a412-fd2f7388bdb1.jpg)
+![Processamento Evento 2](https://user-images.githubusercontent.com/127452811/235823627-4b38f6bc-988f-407c-9ee6-3cb72a91b8ef.jpg)
+![Processamento Evento 3](https://user-images.githubusercontent.com/127452811/235823635-c41dfb3c-8f55-4b4e-9dcf-09ca9d50bf02.jpg)
+![Processamento Evento 4](https://user-images.githubusercontent.com/127452811/235823641-00ef087a-53e0-48af-8d5e-a07a5495738b.jpg)
+![Informações do Evento Solicitado](https://user-images.githubusercontent.com/127452811/235823657-6a93f391-2650-416b-b71a-e3d9f7245da8.jpg)
 
 
 ***
