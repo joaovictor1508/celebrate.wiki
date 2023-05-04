@@ -16,7 +16,7 @@
 ***
 # Contratação
 ![Tela Inicial](https://user-images.githubusercontent.com/127452811/235013428-3ba0ae43-0b02-4458-9ba6-c8298763dfcd.jpg)
-![Preferências](https://user-images.githubusercontent.com/127452811/236349135-44f3fc85-c24b-4005-9cda-b4c40a829124.jpg)
+![Preferências](https://user-images.githubusercontent.com/127452811/236350227-d9bef029-cce9-4f84-9ebf-43f4715320a3.jpg)
 
 
 ![Sem eventos](https://user-images.githubusercontent.com/127452811/236107512-bf1039e2-4bb1-4110-941f-8b6452cb4222.jpg)
