@@ -7,7 +7,7 @@
 ![Registrar Fornecedor](https://user-images.githubusercontent.com/127452811/234461925-78f37115-c884-474d-813a-9c3b548f3edc.jpg)
 
 ![Perfil Usuário 0](https://user-images.githubusercontent.com/127452811/234466562-917d5bee-48eb-4cb6-8829-c48f18dd48a7.jpg)
-![Perfil Usuário 20](https://user-images.githubusercontent.com/127452811/234466605-e6302d53-f321-457b-b8ac-d02bce60dc8e.jpg)
+![Perfil Usuário 20](https://user-images.githubusercontent.com/127452811/236107469-e78fb558-6fa2-4e67-9b52-44b0a9ab745e.jpg)
 ![Perfil Usuário 40](https://user-images.githubusercontent.com/127452811/234466955-9f343401-f286-45c9-923c-68aff1086f0e.jpg)
 ![Perfil Usuário 60](https://user-images.githubusercontent.com/127452811/234466665-1411fe7a-a56f-4626-9b32-ca99b1fbf45e.jpg)
 ![Perfil Usuário 80](https://user-images.githubusercontent.com/127452811/234466921-31355652-5a05-45f8-8d65-360a8913c6db.jpg)
@@ -16,7 +16,8 @@
 ***
 # Contratação
 ![Tela Inicial](https://user-images.githubusercontent.com/127452811/235013428-3ba0ae43-0b02-4458-9ba6-c8298763dfcd.jpg)
-![Escolhe suas Preferências](https://user-images.githubusercontent.com/127452811/228997721-57c453d0-88db-4560-b2bd-36e26ac392d2.png)]
+![Preferências](https://user-images.githubusercontent.com/127452811/236107612-d7d5ee49-54e6-4b13-aa8a-e54f01558f00.png)
+![Sem eventos](https://user-images.githubusercontent.com/127452811/236107512-bf1039e2-4bb1-4110-941f-8b6452cb4222.jpg)
 ![Eventos](https://user-images.githubusercontent.com/127452811/235823594-d10f05e0-f6a4-4b24-bab3-e85cb3b3c889.jpg)
 ![Visualizar Evento](https://user-images.githubusercontent.com/127452811/235823685-a142a69c-040d-47c8-aee0-cd2de25cc109.jpg)
 ![Processamento Evento 1](https://user-images.githubusercontent.com/127452811/235823623-378f939a-cec1-4554-a412-fd2f7388bdb1.jpg)
@@ -28,12 +29,13 @@
 
 ***
 # Pagamento
-![image](https://user-images.githubusercontent.com/127452811/228995982-f4b36a67-71ae-4015-8e5a-68dc7b3a484a.png)
+![Pagamento](https://user-images.githubusercontent.com/127452811/236107665-fa5e0b5f-a27a-4fde-aa11-493e4fb28564.jpg)
+
 
 
 ***
 # Calendário Fornecedor
-![image](https://user-images.githubusercontent.com/91041293/234428424-bbf321ad-716e-4f09-8fd6-08932987f47b.png)
+![Calendário](https://user-images.githubusercontent.com/127452811/236107685-9076baa9-35dc-4780-83e8-5af68cf0dec6.jpg)
 
 ***
 
