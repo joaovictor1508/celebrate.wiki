@@ -5,7 +5,9 @@
 ### [🤖| Protótipos][prototipos]
 ### [📈| Casos de Uso][casos]
 ### [🔖| Especificações][especificacao]
+### [🌍| Diagrama de Domínio][diagramadominio]
 ### [👥| Equipe][equipe]
+
 
 
 [home]: https://github.com/joaovictor1508/celebrate/wiki
