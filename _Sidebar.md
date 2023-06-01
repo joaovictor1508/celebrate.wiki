@@ -6,6 +6,7 @@
 ### [📈| Casos de Uso][casos]
 ### [🔖| Especificações][especificacao]
 ### [🌍| Diagrama de Domínio][diagramadominio]
+### [🛠| Arquiteturas][arquitetura]
 ### [👥| Equipe][equipe]
 
 
@@ -18,6 +19,7 @@
 [equipe]: https://github.com/joaovictor1508/celebrate/wiki/Equipe
 [especificacao]: https://github.com/joaovictor1508/celebrate/wiki/Especifica%C3%A7%C3%B5es
 [diagramadominio]: https://github.com/joaovictor1508/celebrate/wiki/Diagrama-de-Dom%C3%ADnio
+[arquitetura]: https://github.com/joaovictor1508/celebrate/wiki/Arquiteturas-do-Sistema
 
 
 
