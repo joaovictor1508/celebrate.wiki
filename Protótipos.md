@@ -32,11 +32,15 @@
 ***
 
 # Pagamento
+![Selecionar Forma](https://github.com/joaovictor1508/celebrate/assets/127452811/fa8afa27-af78-47ae-a9fa-9afec37628f7)
+
 ![Cartão Débito](https://github.com/joaovictor1508/celebrate/assets/127452811/004a3fef-276e-42f0-8cf2-18453dac40c6)
 ![Cartão Crédito](https://github.com/joaovictor1508/celebrate/assets/127452811/2f89b4b0-0370-4303-89a0-8d547b351797)
 
 ![Boleto Bancário 1](https://github.com/joaovictor1508/celebrate/assets/127452811/0990d268-0596-41bd-89be-8898499fcd73)
 ![Boleto Bancário 2](https://github.com/joaovictor1508/celebrate/assets/127452811/f8da9656-d207-4e7e-8a3f-8d056c4de4b6)
+
+![Confirmando](https://github.com/joaovictor1508/celebrate/assets/127452811/f5eb110b-9b8c-4351-9d60-f3a1bf02d76b)
 
 ***
 
