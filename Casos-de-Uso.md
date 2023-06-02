@@ -17,6 +17,6 @@ _UC002_ - Gateway de Pagamento: Funcionalidade que será utilizada pelo caso de 
 
 _UC003_ - Realiza Cancelamento do Evento: Caso de uso no qual o solicitante desiste do evento com o pagamento já realizado e deseja realizar o cancelamento.
 
-_UC004_ - Cadastrar Serviço ou Produto: Caso de uso que o fornecedor informa o serviço ou produto que quer prestar dentro da plataforma.
+_UC004_ - Cadastrar Serviço ou Produto: Caso de uso que o fornecedor informa o serviço ou produto que quer prestar dentro da plataforma. 
 
 _UC005_ - Realizar Pagamento: Caso de uso que o solicitante realiza toda a seleção de preferências e decide realmente realizar o pagamento daquele evento específico.
