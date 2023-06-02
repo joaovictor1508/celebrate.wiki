@@ -7,7 +7,8 @@
 |4 - Escolhe as particularidades do evento|| | 
 ||5 - Solicita confirmação aos fornecedores escolhidos | |
 |||6 - Confirma a solicitação |
-||7 - Inicia #UC005|  |
+|7 - Recebe confirmação de evento| ||
+||8 - Inicia #UC005|  |
 
 ### UC002 - Gateway de Pagamento
 | Gateway de Pagamento   |Celebre |
