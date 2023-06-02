@@ -17,7 +17,8 @@
 ***
 # Contratação
 ![Tela Inicial](https://user-images.githubusercontent.com/127452811/235013428-3ba0ae43-0b02-4458-9ba6-c8298763dfcd.jpg)
-![Preferências](https://user-images.githubusercontent.com/127452811/236350227-d9bef029-cce9-4f84-9ebf-43f4715320a3.jpg)
+![Preferências](https://user-images.githu
+
 
 ![Sem eventos](https://user-images.githubusercontent.com/127452811/236107512-bf1039e2-4bb1-4110-941f-8b6452cb4222.jpg)
 ![Eventos](https://user-images.githubusercontent.com/127452811/235823594-d10f05e0-f6a4-4b24-bab3-e85cb3b3c889.jpg)
@@ -26,7 +27,7 @@
 ![Processamento Evento 1](https://user-images.githubusercontent.com/127452811/235823623-378f939a-cec1-4554-a412-fd2f7388bdb1.jpg)
 ![Processamento Evento 2](https://user-images.githubusercontent.com/127452811/235823627-4b38f6bc-988f-407c-9ee6-3cb72a91b8ef.jpg)
 ![Processamento Evento 3](https://user-images.githubusercontent.com/127452811/235823635-c41dfb3c-8f55-4b4e-9dcf-09ca9d50bf02.jpg)
-![Processamento Evento 4](https://user-images.githubusercontent.com/127452811/235823641-00ef087a-53e0-48af-8d5e-a07a5495738b.jpg)
+![Processamento Evento 4](https://github.com/joaovictor1508/celebrate/assets/91041293/000a7193-8db7-4f2b-81f1-a9487b444ced)
 ![Informações do Evento Solicitado](https://user-images.githubusercontent.com/127452811/235823657-6a93f391-2650-416b-b71a-e3d9f7245da8.jpg)
 
 ***
@@ -46,6 +47,9 @@
 # Cancelamento
 
 ![image](https://github.com/joaovictor1508/celebrate/assets/91041293/c2b20987-1b20-4e67-a1f3-12ce6f4ea455)
+![image](https://github.com/joaovictor1508/celebrate/assets/91041293/c7b43979-11a2-43bd-b01e-a7bfe8e17bca)
+![image](https://github.com/joaovictor1508/celebrate/assets/91041293/85b6a7d5-86ab-44a3-b3b7-ae6e3a2fe2d6)
+
 
 
 ***
