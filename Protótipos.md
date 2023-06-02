@@ -72,7 +72,7 @@
 ***
 
 # Perfil Fornecedor
-![Calendário](https://user-images.githubusercontent.com/127452811/236107685-9076baa9-35dc-4780-83e8-5af68cf0dec6.jpg)
+![Calendário](https://github.com/joaovictor1508/celebrate/assets/91041293/88909690-f3bd-4bbd-9c57-ee5d68ab1e29)
 
 ***
 
