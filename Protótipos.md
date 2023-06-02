@@ -43,6 +43,10 @@
 ![Confirmando](https://github.com/joaovictor1508/celebrate/assets/127452811/f5eb110b-9b8c-4351-9d60-f3a1bf02d76b)
 
 ***
+#Cancelamento
+![image](https://github.com/joaovictor1508/celebrate/assets/91041293/d473a626-25c2-4f28-a4bc-a879ea22bd5d)
+
+***
 
 # Visão Fornecedor
 ![Produtos e/ou Serviços](https://github.com/joaovictor1508/celebrate/assets/127452811/85ab9aa4-8b0d-40b6-8bb8-a77bdc0c5fa0)
