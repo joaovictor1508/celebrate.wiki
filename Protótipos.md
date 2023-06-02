@@ -44,7 +44,8 @@
 
 ***
 # Cancelamento
-![image](https://github.com/joaovictor1508/celebrate/assets/91041293/92067197-cade-40d7-b6df-aa4cf293da98)
+
+![image](https://github.com/joaovictor1508/celebrate/assets/91041293/c2b20987-1b20-4e67-a1f3-12ce6f4ea455)
 
 
 ***
