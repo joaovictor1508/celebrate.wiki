@@ -25,12 +25,12 @@
 ||2 - Informa aos fornecedores o cancelamento do evento| 
 ||3 - Ressarce o valor de acordo com a política de cancelamento| 
 
-### UC004 - Cadastrar Serviço ou Produto.
+### UC004 - Cadastrar Serviço.
 | Fornecedor| Celebre |
 | ------------- | ------------- |
-|1 - Cadastra serviço ou produto desejado||
-||2 - Verifica se o serviço ou produto solicitado é válido    | 
-||3 - Informa confirmação cadastro de serviço ou produto.|
+|1 - Cadastra o serviço desejado||
+||2 - Verifica se o serviço solicitado é válido    | 
+||3 - Informa confirmação cadastro de serviço.|
 
 ### UC005 - Realizar Pagamento.
 | Solicitante| Celebre |
@@ -41,6 +41,12 @@
 ||4 - Inicia #UC002|
 |5 - Informar confirmação do pagamento ao solicitante.||
 
+### UC006 - Cadastrar Produto.
+| Fornecedor| Celebre |
+| ------------- | ------------- |
+|1 - Cadastra o produto desejado||
+||2 - Verifica se o produto solicitado é válido    | 
+||3 - Informa confirmação cadastro de produto.|
 
 
 
