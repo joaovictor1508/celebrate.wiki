@@ -5,7 +5,7 @@
 ### [🤖| Protótipos][prototipos]
 ### [📈| Casos de Uso][casos]
 ### [🔖| Especificações][especificacao]
-### [🌍| Diagrama de Domínio][diagramadominio]
+### [🌍| Diagrama de Classes][diagramaclasse]
 ### [🛠| Arquiteturas][arquitetura]
 ### [👥| Equipe][equipe]
 
@@ -18,7 +18,7 @@
 [casos]: https://github.com/joaovictor1508/celebrate/wiki/Casos-de-Uso
 [equipe]: https://github.com/joaovictor1508/celebrate/wiki/Equipe
 [especificacao]: https://github.com/joaovictor1508/celebrate/wiki/Especifica%C3%A7%C3%B5es
-[diagramadominio]: https://github.com/joaovictor1508/celebrate/wiki/Diagrama-de-Dom%C3%ADnio
+[diagramaclasse]: https://github.com/joaovictor1508/celebrate/wiki/Diagrama-de-Dom%C3%ADnio
 [arquitetura]: https://github.com/joaovictor1508/celebrate/wiki/Arquiteturas-do-Sistema
 
 
