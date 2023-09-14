@@ -1,23 +1,10 @@
 # **Diagrama**
-![diagrama](https://github.com/joaovictor1508/celebrate/assets/127452811/737812bf-69bb-4409-8d3f-071ce63cae39)
+![diagramaClasses](https://github.com/joaovictor1508/celebrate/assets/127452811/6ee78788-c4cb-4ad9-972e-1962e306b21b)
 
-## Cliente
-### Um dos principais agente do sistema, responsável por contratar eventos.
-|Atributos| Descrição |
-|-----| ----- |
-| Nome | Nome do Cliente|
-| Email | Email do Cliente|
-| Telefone | Telefone do Cliente |
-| CPF | CPF do Cliente |
 
-## Fornecedor
-### Um dos principais agente do sistema, responsável por fornecer os produtos/serviços pro evento.
-| Atributos   | Descrição |
-| ------------- | ------------- |
-| Nome | Nome do Fornecedor |
-| Email | Email do Fornecedor |
-| Telefone | Telefone do Forncedor |
-| CNPJ | CNPJ do Fornecedor |
+![image](https://github.com/joaovictor1508/celebrate/assets/127452811/d18da999-ab28-41b5-807f-5f2ca5146744)
+
+![image](https://github.com/joaovictor1508/celebrate/assets/127452811/8dfdfb75-ac3a-4134-a058-d0e8832f6678)
 
 ## Evento
 ### Classe evento reúne as classes produto e serviço para a realização do evento customizado.
