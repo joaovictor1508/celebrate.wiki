@@ -2,9 +2,9 @@
 ![diagramaClasses](https://github.com/joaovictor1508/celebrate/assets/127452811/6ee78788-c4cb-4ad9-972e-1962e306b21b)
 
 # **Classes**
-![Usuario](https://github.com/joaovictor1508/celebrate/assets/127452811/d18da999-ab28-41b5-807f-5f2ca5146744)
+![Usuario](https://github.com/joaovictor1508/celebrate/assets/127452811/32aaab23-889c-4309-bd33-a215805357d4)
 
-![Fornecedor](https://github.com/joaovictor1508/celebrate/assets/127452811/8dfdfb75-ac3a-4134-a058-d0e8832f6678)
+![Fornecedor](https://github.com/joaovictor1508/celebrate/assets/127452811/7d95aa9f-e896-4e7b-b9ce-10a4c60f4422)
 
 ![Cliente](https://github.com/joaovictor1508/celebrate/assets/127452811/6eab2c5e-cd6f-486e-b6b1-af6db1af96f3)
 
