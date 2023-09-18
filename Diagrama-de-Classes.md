@@ -1,5 +1,6 @@
 # **Diagrama**
-![diagramaClasses](https://github.com/joaovictor1508/celebrate/assets/127452811/6ee78788-c4cb-4ad9-972e-1962e306b21b)
+![diagramaClasses](https://github.com/joaovictor1508/celebrate/assets/127452811/8617ad63-c0d9-403f-b6fd-5cbdd5619984)
+
 
 # **Classes**
 ![Usuario](https://github.com/joaovictor1508/celebrate/assets/127452811/32aaab23-889c-4309-bd33-a215805357d4)
