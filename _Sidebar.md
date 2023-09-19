@@ -6,6 +6,7 @@
 ### [📈| Casos de Uso][casos]
 ### [🔖| Especificações][especificacao]
 ### [🌍| Diagrama de Classes][diagramaclasse]
+### [🎲| Diagrama de Objetos][diagramaObj]
 ### [🛠| Arquiteturas][arquitetura]
 ### [👥| Equipe][equipe]
 
@@ -20,6 +21,8 @@
 [especificacao]: https://github.com/joaovictor1508/celebrate/wiki/Especifica%C3%A7%C3%B5es
 [diagramaclasse]: https://github.com/joaovictor1508/celebrate/wiki/Diagrama-de-Classes
 [arquitetura]: https://github.com/joaovictor1508/celebrate/wiki/Arquiteturas-do-Sistema
+[diagramaObj]: https://github.com/joaovictor1508/celebrate/wiki/Diagrama-de-Objetos
+
 
 
 
