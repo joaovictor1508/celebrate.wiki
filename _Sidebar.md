@@ -23,7 +23,7 @@
 [diagramaclasse]: https://github.com/joaovictor1508/celebrate/wiki/Diagrama-de-Classes
 [arquitetura]: https://github.com/joaovictor1508/celebrate/wiki/Arquiteturas-do-Sistema
 [diagramaObj]: https://github.com/joaovictor1508/celebrate/wiki/Diagrama-de-Objetos
-[diagramaSeq]: https://github.com/joaovictor1508/celebrate/wiki/Diagrama-de-Sequencia
+[diagramaSeq]: https://github.com/joaovictor1508/celebrate/wiki/Diagrama-de-Sequência
 
 
 
